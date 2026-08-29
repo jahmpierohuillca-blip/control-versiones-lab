@@ -4,4 +4,6 @@ public class Calculadora {
         System.out.println("Suma resuelta");
         System.out.println("Multiplicacion resuelta");
     }
-}
+}System.out.println("Multiplicacion resuelta"); 
+======= 
+System.out.println("Resta resuelta"); 
